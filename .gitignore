@@ -1,0 +1,13 @@
+# local working notes -- never commit
+CLAUDE.md
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# generated build artifacts (see BUILDING.md: out/ is untracked)
+builder/out/
+tests/out/
